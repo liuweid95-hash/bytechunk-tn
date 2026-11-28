@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bytechunk-tn"
+version = "0.1.0"
+description = "Zero-C++ pure-Python tensor network contraction path optimizer (Spectral+KL + Linear Multi-Greedy + 8-bit Byte-Chunk Exact DP)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Weida Liu"}
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+bench = [
+    "cotengra>=0.8.0",
+    "opt-einsum>=3.3.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["bytechunk_tn*"]

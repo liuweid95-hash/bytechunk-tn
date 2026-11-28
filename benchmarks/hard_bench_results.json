@@ -1,0 +1,52 @@
+[
+  {
+    "label": "PEPS-2D-10x10",
+    "n_tensors": 100,
+    "bytechunk_log10_flops": 5.2643,
+    "bytechunk_log2_mem": 10.0,
+    "bytechunk_ms": 542.3,
+    "ctg_hyper_reconf_log10_flops": 5.3076,
+    "ctg_hyper_reconf_log2_mem": 11.0,
+    "ctg_hyper_reconf_ms": 2710.34
+  },
+  {
+    "label": "PEPS-2D-12x12",
+    "n_tensors": 144,
+    "bytechunk_log10_flops": 6.1198,
+    "bytechunk_log2_mem": 13.0,
+    "bytechunk_ms": 967.54,
+    "ctg_hyper_reconf_log10_flops": 6.3095,
+    "ctg_hyper_reconf_log2_mem": 13.0,
+    "ctg_hyper_reconf_ms": 4341.34
+  },
+  {
+    "label": "QAOA-3Reg-100",
+    "n_tensors": 100,
+    "bytechunk_log10_flops": 6.8406,
+    "bytechunk_log2_mem": 17.0,
+    "bytechunk_ms": 477.45,
+    "ctg_hyper_reconf_log10_flops": 6.836,
+    "ctg_hyper_reconf_log2_mem": 17.0,
+    "ctg_hyper_reconf_ms": 3707.92
+  },
+  {
+    "label": "Lattice-3D-5x5x5",
+    "n_tensors": 125,
+    "bytechunk_log10_flops": 11.4283,
+    "bytechunk_log2_mem": 31.0,
+    "bytechunk_ms": 1310.36,
+    "ctg_hyper_reconf_log10_flops": 11.5331,
+    "ctg_hyper_reconf_log2_mem": 31.0,
+    "ctg_hyper_reconf_ms": 7953.26
+  },
+  {
+    "label": "Sycamore-RQC-25q-d14(140n)",
+    "n_tensors": 140,
+    "bytechunk_log10_flops": 9.6606,
+    "bytechunk_log2_mem": 25.0,
+    "bytechunk_ms": 870.55,
+    "ctg_hyper_reconf_log10_flops": 9.6097,
+    "ctg_hyper_reconf_log2_mem": 25.0,
+    "ctg_hyper_reconf_ms": 6591.24
+  }
+]
